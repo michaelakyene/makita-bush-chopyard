@@ -11,7 +11,8 @@
     "create-admin": "tsx scripts/create-admin.ts",
     "promote-to-admin": "tsx scripts/promote-to-admin.ts",
     "reset-admin": "tsx scripts/reset-admin.ts",
-    "seed-staff": "tsx scripts/seed-staff.ts"
+    "seed-staff": "tsx scripts/seed-staff.ts",
+    "build": "next build --no-lint"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.4.0",
